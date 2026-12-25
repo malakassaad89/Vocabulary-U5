@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEXICON | Issue 05: Grade 7 Vocabulary</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Inter"', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        ink: '#18181b',
+                        paper: '#faf9f6',
+                        accent: '#9f1239', // Deep editorial crimson
+                        gold: '#b45309',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #faf9f6;
+            color: #18181b;
+        }
+        .magazine-dropcap::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 3.75rem;
+            float: left;
+            line-height: 0.8;
+            padding-right: 0.5rem;
+            padding-top: 0.25rem;
+            color: #9f1239;
+        }
+        @media print {
+            body {
+                background-color: #ffffff !important;
+                color: #000000 !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-break-inside-avoid {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            header, section, article {
+                box-shadow: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-accent selection:text-white">
+
+    <!-- Top Utility Bar -->
+    <div class="no-print border-b border-zinc-300 bg-white/90 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between text-xs uppercase tracking-widest font-semibold text-zinc-600">
+            <div class="flex items-center space-x-3">
+                <span class="text-ink font-bold">Issue No. 05</span>
+                <span class="hidden md:inline text-zinc-400">|</span>
+                <span class="hidden md:inline text-zinc-500">Grade 7</span>
+            </div>
+            <nav class="hidden sm:flex space-x-6">
+                <a href="#feature" class="hover:text-accent transition-colors">Feature</a>
+                <a href="#glossary" class="hover:text-accent transition-colors">The 20 Words</a>
+                <a href="#syn-ant" class="hover:text-accent transition-colors">Nuance & Contrast</a>
+                <a href="#quiz" class="hover:text-accent transition-colors">Interactive Quiz</a>
+            </nav>
+            <button id="download-pdf-btn" onclick="downloadPDF()" class="bg-accent hover:bg-rose-800 text-white px-4 py-2 text-[11px] font-bold uppercase tracking-widest transition-colors flex items-center gap-2 rounded-sm shadow-sm cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+                <span id="download-pdf-text">Download PDF</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Masthead / Magazine Cover -->
+    <header class="border-b-4 border-ink pt-10 pb-8 px-4 sm:px-6 lg:px-8 bg-paper">
+        <div class="max-w-7xl mx-auto text-center">
+            <p class="text-xs sm:text-sm uppercase tracking-[0.25em] font-semibold text-accent mb-3">
+                Zahrat Al-Sahra'a International School &bull; Jeddah, KSA
+            </p>
+            <h1 class="font-serif text-6xl sm:text-8xl md:text-9xl font-black tracking-tight text-ink leading-none mb-4">
+                LEXICON
+            </h1>
+            <div class="flex flex-col sm:flex-row items-center justify-between border-t border-b border-zinc-400 py-2 text-xs font-medium uppercase tracking-widest text-zinc-700 mt-4">
+                <span>Vol. V &bull; Grade 7 Edition</span>
+                <span class="my-1 sm:my-0 text-accent font-bold">Academic Year 2026&ndash;2027</span>
+                <span>Unit 5 Interactive Study Guide</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+        <!-- Cover Feature Article -->
+        <section id="feature" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start border-b border-zinc-300 pb-16 print-break-inside-avoid">
+            <div class="lg:col-span-7 space-y-6">
+                <span class="inline-block bg-ink text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1">
+                    Cover Story
+                </span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold leading-tight text-ink">
+                    Unleashing Your <em class="italic text-accent">Potential</em>: Words That Build Substantial Clarity
+                </h2>
+                <p class="text-lg sm:text-xl text-zinc-600 font-serif italic leading-relaxed">
+                    From distinguishing genuine truth from counterfeit claims to navigating life's uncertainties with tactful grace, Unit 5 brings twenty essential words into focus.
+                </p>
+                <div class="prose prose-zinc max-w-none text-zinc-800 leading-relaxed space-y-4">
+                    <p class="magazine-dropcap">
+                        Every human being is <strong>fallible</strong>, yet language gives us the power to learn, grow, and <strong>consolidate</strong> our best ideas. In this fifth edition of <em>Lexicon</em>, we step away from <strong>grimy</strong> routines and explore words that are as <strong>radiant</strong> as they are practical. Whether sharing amusing <strong>anecdotes</strong> or describing quiet <strong>rural</strong> landscapes, precision turns simple sentences into memorable stories.
+                    </p>
+                    <p>
+                        Don't let the <strong>fickle</strong> nature of memory hold you back. Use this interactive magazine to master every definition, compare subtle synonyms and antonyms, and challenge yourself with the Editor’s Desk Quiz below. When you are ready to study offline, simply click <strong>Download PDF</strong> in the top bar to save a clean, print-ready copy.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Editorial Highlight Box -->
+            <div class="lg:col-span-5 bg-white border border-zinc-300 p-6 sm:p-8 shadow-sm relative">
+                <div class="absolute -top-3 left-6 bg-accent text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1">
+                    Inside This Issue
+                </div>
+                <ul class="space-y-4 mt-2 divide-y divide-zinc-200">
+                    <li class="pt-2 flex items-start gap-4">
+                        <span class="font-serif text-2xl font-bold text-accent">01</span>
+                        <div>
+                            <h3 class="font-bold text-sm uppercase tracking-wider">The Complete Dossier</h3>
+                            <p class="text-sm text-zinc-600">All 20 Unit 5 words with definitions, parts of speech, and real sentence examples from your workbook.</p>
+                        </div>
+                    </li>
+                    <li class="pt-4 flex items-start gap-4">
+                        <span class="font-serif text-2xl font-bold text-accent">02</span>
+                        <div>
+                            <h3 class="font-bold text-sm uppercase tracking-wider">Shades of Meaning</h3>
+                            <p class="text-sm text-zinc-600">A side-by-side breakdown of the Unit 5 Synonyms and Antonyms exercises.</p>
+                        </div>
+                    </li>
+                    <li class="pt-4 flex items-start gap-4">
+                        <span class="font-serif text-2xl font-bold text-accent">03</span>
+                        <div>
+                            <h3 class="font-bold text-sm uppercase tracking-wider">The Interactive Quiz</h3>
+                            <p class="text-sm text-zinc-600">Test your mastery with instant feedback on key sentences from the Unit 5 PDF.</p>
+                        </div>
+                    </li>
+                </ul>
+                <div class="mt-6 pt-4 border-t border-zinc-200 flex items-center justify-between text-xs text-zinc-500">
+                    <span>Print-Ready PDF Included</span>
+                    <a href="#quiz" class="no-print text-accent font-bold hover:underline">Jump to Quiz &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: The 20 Vocabulary Words Dossier -->
+        <section id="glossary" class="space-y-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between border-b-2 border-ink pb-4 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-accent">Reference Dossier</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink mt-1">The Unit 5 Lexicon</h2>
+                </div>
+                <div class="no-print flex flex-wrap gap-2" id="filter-buttons">
+                    <button data-filter="all" class="filter-btn active px-3 py-1.5 text-xs font-semibold uppercase tracking-wider border border-ink bg-ink text-white transition-colors">All (20)</button>
+                    <button data-filter="noun" class="filter-btn px-3 py-1.5 text-xs font-semibold uppercase tracking-wider border border-zinc-300 bg-white text-zinc-700 hover:border-ink transition-colors">Nouns</button>
+                    <button data-filter="verb" class="filter-btn px-3 py-1.5 text-xs font-semibold uppercase tracking-wider border border-zinc-300 bg-white text-zinc-700 hover:border-ink transition-colors">Verbs</button>
+                    <button data-filter="adj" class="filter-btn px-3 py-1.5 text-xs font-semibold uppercase tracking-wider border border-zinc-300 bg-white text-zinc-700 hover:border-ink transition-colors">Adjectives</button>
+                </div>
+            </div>
+
+            <!-- Cards Grid -->
+            <div id="vocab-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </section>
+
+        <!-- Section 3: Synonyms & Antonyms Feature Spread -->
+        <section id="syn-ant" class="grid grid-cols-1 lg:grid-cols-2 gap-8 border-t-2 border-ink pt-12 print-break-inside-avoid">
+            <!-- Synonyms Column -->
+            <div class="bg-white border border-zinc-300 p-6 sm:p-8 shadow-sm">
+                <div class="flex items-center justify-between border-b border-zinc-200 pb-3 mb-6">
+                    <h3 class="font-serif text-2xl font-bold text-ink">Synonym Spotlight</h3>
+                    <span class="text-[10px] font-bold uppercase tracking-widest bg-zinc-100 px-2.5 py-1 text-zinc-600">Same Meaning</span>
+                </div>
+                <p class="text-sm text-zinc-600 mb-6 italic">Match each bolded expression from the Unit 5 workbook to its precise vocabulary equivalent.</p>
+                <div class="space-y-3" id="synonyms-list">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- Antonyms Column -->
+            <div class="bg-ink text-paper p-6 sm:p-8 shadow-sm">
+                <div class="flex items-center justify-between border-b border-zinc-700 pb-3 mb-6">
+                    <h3 class="font-serif text-2xl font-bold text-white">Antonym Contrast</h3>
+                    <span class="text-[10px] font-bold uppercase tracking-widest bg-accent px-2.5 py-1 text-white">Opposite Meaning</span>
+                </div>
+                <p class="text-sm text-zinc-400 mb-6 italic">Explore the dramatic shifts in meaning when pairing Unit 5 words with their opposites.</p>
+                <div class="space-y-4" id="antonyms-list">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Interactive Self-Check Quiz -->
+        <section id="quiz" class="bg-white border-2 border-ink p-6 sm:p-10 shadow-md print-break-inside-avoid">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-zinc-200 pb-6 mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-accent">Interactive Challenge</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink mt-1">Editor’s Desk Quiz</h2>
+                    <p class="text-sm text-zinc-600 mt-1">Select the word that best completes each sentence from the Unit 5 exercises.</p>
+                </div>
+                <div class="no-print bg-paper border border-zinc-300 px-4 py-2 text-center min-w-[120px]">
+                    <span class="block text-[10px] uppercase tracking-widest text-zinc-500 font-bold">Score</span>
+                    <span id="quiz-score" class="font-serif text-2xl font-bold text-accent">0 / 6</span>
+                </div>
+            </div>
+
+            <div id="quiz-container" class="space-y-6">
+                <!-- Populated via JS -->
+            </div>
+
+            <div class="no-print mt-8 pt-6 border-t border-zinc-200 flex items-center justify-between">
+                <button id="reset-quiz-btn" class="px-5 py-2.5 text-xs font-bold uppercase tracking-widest border border-ink text-ink hover:bg-ink hover:text-white transition-colors">
+                    Reset Quiz
+                </button>
+                <p id="quiz-feedback-summary" class="text-sm font-medium text-zinc-600 italic"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="border-t-4 border-ink bg-paper py-10 px-4 sm:px-6 lg:px-8 mt-12">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500 uppercase tracking-widest">
+            <span class="font-serif font-bold text-ink text-lg tracking-normal">LEXICON</span>
+            <span>Zahrat Al-Sahra'a International School &bull; Grade 7 Unit 5</span>
+            <span>Interactive Learning Edition</span>
+        </div>
+    </footer>
+
+    <script>
+        // Complete Unit 5 Vocabulary Dataset extracted from the PDF
+        const vocabData = [
+            { word: "anecdote", pos: ["noun"], posLabel: "Noun", def: "A short account of an incident in someone's life.", example: "The new book of presidential anecdotes contains many amusing stories involving our Chief Executives, both past and present." },
+            { word: "consolidate", pos: ["verb"], posLabel: "Verb", def: "To combine, unite; to make solid or firm.", example: "The Board of Education believes it would save considerable money to consolidate three small schools into one big school." },
+            { word: "counterfeit", pos: ["noun", "adj", "verb"], posLabel: "N. / Adj. / V.", def: "(n.) an imitation designed to deceive; (adj.) not genuine, fake; (v.) to make an illegal copy.", example: "Since all our cashiers handle large sums of money, we have given them special training in recognizing counterfeit bills." },
+            { word: "docile", pos: ["adj"], posLabel: "Adjective", def: "Easily taught, led, or managed; obedient.", example: "Because I had expected the children to be hard to handle, I was pleasantly surprised by their docile behavior." },
+            { word: "dominate", pos: ["verb"], posLabel: "Verb", def: "To rule over by strength or power, control; to tower over, command due to height.", example: "The wily old senator had such a forceful and aggressive personality that he soon came to dominate his entire party." },
+            { word: "entreat", pos: ["verb"], posLabel: "Verb", def: "To beg, implore, ask earnestly.", example: "\"As a mother,\" the woman said to the judge, \"I entreat you to show leniency toward my son.\"" },
+            { word: "fallible", pos: ["adj"], posLabel: "Adjective", def: "Capable of being wrong, mistaken, or inaccurate.", example: "There is an old saying that pencils are made with erasers because human beings are fallible." },
+            { word: "fickle", pos: ["adj"], posLabel: "Adjective", def: "Liable to change very rapidly, erratic; marked by a lack of constancy or steadiness, inconsistent.", example: "The taste of the public is so fickle that a TV performer who is a big hit one year may be forgotten the next." },
+            { word: "fugitive", pos: ["noun", "adj"], posLabel: "Noun / Adj.", def: "(n.) one who flees or runs away; (adj.) fleeting, lasting a very short time; wandering; difficult to grasp.", example: "Trying desperately to avoid the police, the fugitive hid in the cellar of the abandoned house." },
+            { word: "grimy", pos: ["adj"], posLabel: "Adjective", def: "Very dirty, covered with dirt or soot.", example: "The windows had become so grimy and spotted that it took me some time to get them clean." },
+            { word: "iota", pos: ["noun"], posLabel: "Noun", def: "A very small part or quantity.", example: "We discovered that there was not an iota of truth in the rumors that they had spread so eagerly." },
+            { word: "maul", pos: ["verb", "noun"], posLabel: "Verb / Noun", def: "(v.) to beat or knock about, handle roughly; to mangle; (n.) a heavy hammer.", example: "The boat has been so badly mauled by the storm that it will have to be overhauled before it can be used again." },
+            { word: "potential", pos: ["adj", "noun"], posLabel: "Adj. / Noun", def: "(adj.) possible, able to happen; (n.) something that can develop or become a reality.", example: "Though Company A has very little chance of expanding in the near future, the potential growth rate of Company B is staggering." },
+            { word: "radiant", pos: ["adj"], posLabel: "Adjective", def: "Shining, bright; giving forth light or energy.", example: "As she told us the good news, her face was radiant with joy." },
+            { word: "rural", pos: ["adj"], posLabel: "Adjective", def: "Relating to farm areas and life in the country.", example: "After living so long in a large city, I was happy to spend a few weeks in those beautiful rural surroundings." },
+            { word: "substantial", pos: ["adj"], posLabel: "Adjective", def: "Large, important; major, significant; prosperous; not imaginary, material.", example: "Despite the doctor's best efforts, there has been no substantial change in the patient's condition for weeks." },
+            { word: "tactful", pos: ["adj"], posLabel: "Adjective", def: "Skilled in handling difficult situations or people, polite.", example: "To be tactful in everyday life means doing whatever you can to avoid hurting the feelings of other people." },
+            { word: "tamper", pos: ["verb"], posLabel: "Verb", def: "To interfere with; to handle in a secret and improper way.", example: "I took my car to a qualified repair shop, rather than run the risk of damaging it further by tampering with it myself." },
+            { word: "ultimate", pos: ["adj"], posLabel: "Adjective", def: "Last, final; most important or extreme; eventual; basic, fundamental.", example: "Though the United Nations has many lesser objectives, its ultimate goal is to achieve lasting world peace." },
+            { word: "uncertainty", pos: ["noun"], posLabel: "Noun", def: "Doubt, the state of being unsure.", example: "Unwilling to bear the uncertainty any longer, I called the Dean of Admissions to find out if I had been admitted." }
+        ];
+
+        const synonymsData = [
+            { phrase: "a lovely, rustic, wooded landscape", answer: "rural" },
+            { phrase: "to meddle with the truth", answer: "tamper" },
+            { phrase: "made remarkable progress last week", answer: "substantial" },
+            { phrase: "made a diplomatic remark", answer: "tactful" },
+            { phrase: "is changeable in his moods", answer: "fickle" },
+            { phrase: "to gather together notes from different sources", answer: "consolidate" },
+            { phrase: "would beseech me to give them money", answer: "entreat" }
+        ];
+
+        const antonymsData = [
+            { phrase: "a traffic jam in a crowded urban area", answer: "rural" },
+            { phrase: "a boorish person pushing to the head of the line", answer: "tactful" },
+            { phrase: "to separate the members of the two clubs", answer: "consolidate" },
+            { phrase: "a good idea to leave it alone", answer: "tamper" },
+            { phrase: "as invariable as an atomic clock", answer: "fickle" }
+        ];
+
+        const quizQuestions = [
+            {
+                id: 1,
+                sentence: "Since all our cashiers handle large sums of money, we have given them special training in recognizing ________ bills.",
+                options: ["counterfeit", "docile", "rural", "radiant"],
+                correct: "counterfeit"
+            },
+            {
+                id: 2,
+                sentence: "Because I had expected the children to be hard to handle, I was pleasantly surprised by their ________ behavior.",
+                options: ["fickle", "grimy", "docile", "fallible"],
+                correct: "docile"
+            },
+            {
+                id: 3,
+                sentence: "To be ________ in everyday life means doing whatever you can to avoid hurting the feelings of other people.",
+                options: ["substantial", "tactful", "ultimate", "potential"],
+                correct: "tactful"
+            },
+            {
+                id: 4,
+                sentence: "The Board of Education believes it would save considerable money to ________ three small schools into one big school.",
+                options: ["dominate", "entreat", "tamper", "consolidate"],
+                correct: "consolidate"
+            },
+            {
+                id: 5,
+                sentence: "There is an old saying that pencils are made with erasers because human beings are ________.",
+                options: ["fallible", "radiant", "rural", "docile"],
+                correct: "fallible"
+            },
+            {
+                id: 6,
+                sentence: "We discovered that there was not a(n) ________ of truth in the rumors that they had spread so eagerly.",
+                options: ["anecdote", "fugitive", "iota", "uncertainty"],
+                correct: "iota"
+            }
+        ];
+
+        // Render Vocabulary Cards
+        const vocabGrid = document.getElementById('vocab-grid');
+        function renderVocab(filter = 'all') {
+            vocabGrid.innerHTML = '';
+            const filtered = filter === 'all' ? vocabData : vocabData.filter(item => item.pos.includes(filter));
+            
+            filtered.forEach((item) => {
+                const card = document.createElement('article');
+                card.className = "bg-white border border-zinc-300 p-6 flex flex-col justify-between hover:border-ink transition-all shadow-sm group print-break-inside-avoid";
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-baseline justify-between border-b border-zinc-200 pb-2 mb-3">
+                            <div class="flex items-center gap-2">
+                                <h3 class="font-serif text-2xl font-bold text-ink group-hover:text-accent transition-colors capitalize">${item.word}</h3>
+                                <button onclick="speakWord('${item.word}', this)" title="Listen to pronunciation" aria-label="Pronounce ${item.word}" class="no-print text-zinc-400 hover:text-accent transition-colors p-1 rounded-full hover:bg-rose-50 focus:outline-none">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                                    </svg>
+                                </button>
+                            </div>
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-500">${item.posLabel}</span>
+                        </div>
+                        <p class="text-sm text-zinc-700 leading-relaxed mb-4">${item.def}</p>
+                    </div>
+                    <blockquote class="border-l-2 border-accent pl-3 text-xs italic text-zinc-600 leading-relaxed">
+                        &ldquo;${item.example}&rdquo;
+                    </blockquote>
+                `;
+                vocabGrid.appendChild(card);
+            });
+        }
+
+        // Web Speech API Pronunciation Function
+        function speakWord(word, btn) {
+            if (!('speechSynthesis' in window)) {
+                return;
+            }
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(word);
+            utterance.lang = 'en-US';
+            utterance.rate = 0.85; // Slightly slower for clear student comprehension
+            
+            btn.classList.add('text-accent', 'scale-110');
+            utterance.onend = () => {
+                btn.classList.remove('text-accent', 'scale-110');
+            };
+            utterance.onerror = () => {
+                btn.classList.remove('text-accent', 'scale-110');
+            };
+            window.speechSynthesis.speak(utterance);
+        }
+
+        // Filter Button Logic
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-ink', 'text-white', 'border-ink');
+                    b.classList.add('bg-white', 'text-zinc-700', 'border-zinc-300');
+                });
+                e.target.classList.remove('bg-white', 'text-zinc-700', 'border-zinc-300');
+                e.target.classList.add('bg-ink', 'text-white', 'border-ink');
+                renderVocab(e.target.dataset.filter);
+            });
+        });
+
+        // Render Synonyms & Antonyms
+        const synList = document.getElementById('synonyms-list');
+        synonymsData.forEach((item, i) => {
+            const row = document.createElement('div');
+            row.className = "flex items-center justify-between text-sm border-b border-zinc-100 pb-2 gap-4";
+            row.innerHTML = `
+                <span class="text-zinc-700"><strong class="text-zinc-400 mr-2">${i + 1}.</strong>${item.phrase}</span>
+                <span class="font-serif font-bold text-accent text-base whitespace-nowrap">${item.answer}</span>
+            `;
+            synList.appendChild(row);
+        });
+
+        const antList = document.getElementById('antonyms-list');
+        antonymsData.forEach((item, i) => {
+            const row = document.createElement('div');
+            row.className = "flex items-center justify-between text-sm border-b border-zinc-800 pb-3 gap-4";
+            row.innerHTML = `
+                <span class="text-zinc-300"><strong class="text-zinc-500 mr-2">${i + 1}.</strong>${item.phrase}</span>
+                <span class="font-serif font-bold text-white text-base bg-zinc-800 px-2.5 py-0.5 rounded whitespace-nowrap">${item.answer}</span>
+            `;
+            antList.appendChild(row);
+        });
+
+        // Quiz Logic
+        let score = 0;
+        let answeredCount = 0;
+        const quizContainer = document.getElementById('quiz-container');
+        const scoreEl = document.getElementById('quiz-score');
+        const summaryEl = document.getElementById('quiz-feedback-summary');
+
+        function renderQuiz() {
+            score = 0;
+            answeredCount = 0;
+            scoreEl.textContent = `0 / ${quizQuestions.length}`;
+            summaryEl.textContent = '';
+            quizContainer.innerHTML = '';
+
+            quizQuestions.forEach((q, idx) => {
+                const qDiv = document.createElement('div');
+                qDiv.className = "border border-zinc-200 bg-paper p-5 print-break-inside-avoid";
+                qDiv.innerHTML = `
+                    <p class="text-base font-medium text-ink mb-4">
+                        <span class="font-serif font-bold text-accent mr-2">${idx + 1}.</span>
+                        ${q.sentence}
+                    </p>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="q-options-${q.id}">
+                        ${q.options.map(opt => `
+                            <button data-qid="${q.id}" data-val="${opt}" class="quiz-opt px-3 py-2 text-sm font-medium border border-zinc-300 bg-white text-ink hover:border-ink transition-all text-center">
+                                ${opt}
+                            </button>
+                        `).join('')}
+                    </div>
+                `;
+                quizContainer.appendChild(qDiv);
+            });
+
+            document.querySelectorAll('.quiz-opt').forEach(btn => {
+                btn.addEventListener('click', handleAnswer);
+            });
+        }
+
+        function handleAnswer(e) {
+            const btn = e.target;
+            const qid = parseInt(btn.dataset.qid);
+            const selected = btn.dataset.val;
+            const question = quizQuestions.find(q => q.id === qid);
+            const parent = document.getElementById(`q-options-${qid}`);
+            
+            parent.querySelectorAll('button').forEach(b => {
+                b.disabled = true;
+                b.classList.remove('hover:border-ink');
+                if (b.dataset.val === question.correct) {
+                    b.classList.remove('bg-white', 'border-zinc-300', 'text-ink');
+                    b.classList.add('bg-emerald-700', 'border-emerald-700', 'text-white');
+                }
+            });
+
+            answeredCount++;
+            if (selected === question.correct) {
+                score++;
+            } else {
+                btn.classList.remove('bg-white', 'border-zinc-300', 'text-ink');
+                btn.classList.add('bg-accent', 'border-accent', 'text-white');
+            }
+
+            scoreEl.textContent = `${score} / ${quizQuestions.length}`;
+
+            if (answeredCount === quizQuestions.length) {
+                if (score === quizQuestions.length) {
+                    summaryEl.textContent = "Outstanding! You have mastered the Unit 5 lexicon.";
+                } else if (score >= 4) {
+                    summaryEl.textContent = "Strong work! Review the glossary above for the missed terms.";
+                } else {
+                    summaryEl.textContent = "Keep studying the dossier above and try the quiz again!";
+                }
+            }
+        }
+
+        document.getElementById('reset-quiz-btn').addEventListener('click', renderQuiz);
+
+        // Direct PDF Download Function (works even inside restricted preview iframes)
+        function downloadPDF() {
+            const btn = document.getElementById('download-pdf-btn');
+            const btnText = document.getElementById('download-pdf-text');
+            const originalText = btnText.textContent;
+
+            if (typeof html2pdf === 'undefined') {
+                window.print();
+                return;
+            }
+
+            btn.disabled = true;
+            btnText.textContent = 'Generating PDF...';
+
+            // Temporarily hide .no-print elements for a clean magazine PDF
+            const noPrintEls = document.querySelectorAll('.no-print');
+            noPrintEls.forEach(el => el.style.display = 'none');
+
+            const opt = {
+                margin:       [10, 10, 10, 10],
+                filename:     'LEXICON-Unit-5-Magazine.pdf',
+                image:        { type: 'jpeg', quality: 0.98 },
+                html2canvas:  { scale: 2, useCORS: true, logging: false },
+                jsPDF:        { unit: 'mm', format: 'a4', orientation: 'portrait' },
+                pagebreak:    { mode: ['avoid-all', 'css', 'legacy'] }
+            };
+
+            html2pdf().set(opt).from(document.body).save().then(() => {
+                noPrintEls.forEach(el => el.style.display = '');
+                btn.disabled = false;
+                btnText.textContent = originalText;
+            }).catch(() => {
+                noPrintEls.forEach(el => el.style.display = '');
+                btn.disabled = false;
+                btnText.textContent = originalText;
+                window.print();
+            });
+        }
+
+        // Initialize
+        renderVocab();
+        renderQuiz();
+    </script>
+</body>
+</html>
